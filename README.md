@@ -22,11 +22,6 @@ hamza-yousaf@github:~$ cat general.txt
   Institution.........: Toronto Metropolitan University (BSc Hons)
   Major...............: Computer Science (Co-op)
   Year of Study.......: Third year
-  Expected Grad.......: April 2028 (or April 2029 upon completion of 4 work terms as per TMU's Co-op Program)
-
-  Languages...........: TypeScript, JavaScript, Python, Java, C, C++
-  Frameworks..........: React.js, Next.js, Node.js, Express.js, FastAPI
-  Libraries...........: NumPy, TensorFlow, OpenCV
 
 ════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
 
